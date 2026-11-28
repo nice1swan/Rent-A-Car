@@ -19,5 +19,5 @@ double CommercialVehicle::rentCalculate(int dayCount) const {
 
 void CommercialVehicle ::printInformation() const {
 	Car::printInformation();
-	std::cout << "Load Capacity: " << loadCapacity << "Tons"<< std::endl;
+	std::cout << "Load Capacity: " << loadCapacity << " Tons"<< std::endl;
 }
