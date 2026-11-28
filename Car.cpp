@@ -13,6 +13,6 @@ Car::Car(const std::string& plate, const std::string& brandModel, double startDa
 
 void Car :: printInformation() const {
 	std::cout << "Plate: " << plate << std::endl;
-	std::cout << "Brand-Model" << brandModel << std::endl;
+	std::cout << "Brand-Model: " << brandModel << std::endl;
 	std::cout << "Start Daily Price: " << startDailyPrice << std::endl;
 }
