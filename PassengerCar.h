@@ -4,11 +4,11 @@
 class PassengerCar : public Car
 {
 public:
-	PassengerCar(std::string plate, std::string brandModel, double startDailyPrice, bool automaticDrive);
+	PassengerCar(const std::string& plate, const std::string& brandModel, double startDailyPrice, bool automaticDrive);
 	
 public:
-	double rentCalculate() const;
-	void printInformation() const;
+	double rentCalculate(int dayCount) const override;
+	void printInformation() const override;
 
 private:
 	bool automaticDrive;
